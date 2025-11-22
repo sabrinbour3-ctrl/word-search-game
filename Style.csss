@@ -1,0 +1,51 @@
+/* style.css */
+
+/* 1. تنسيق الجسم ديال الصفحة بالكامل */
+body {
+    font-family: Arial, sans-serif;
+    display: flex; /* كايساعدنا باش نوسطو العناصر */
+    justify-content: center; /* توسيط أفقي */
+    align-items: flex-start; /* توسيط عمودي (في الأعلى) */
+    min-height: 100vh; /* الصفحة كتاخد الارتفاع الكامل للشاشة */
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f9; /* لون رمادي فاتح للخلفية */
+    color: #333;
+}
+
+/* 2. تنسيق حاوية اللعبة الرئيسية */
+#game-container {
+    background-color: #ffffff; /* خلفية بيضاء للعبة */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* ظل خفيف كيعطي منظر جميل */
+    max-width: 400px; /* تحديد عرض اللعبة باش تبان مزيان فالتليفون */
+    width: 100%;
+    text-align: center;
+}
+
+h1 {
+    color: #4a90e2; /* لون أزرق جذاب للعناوين */
+    margin-top: 0;
+}
+
+/* 3. تنسيق قائمة الكلمات المطلوبة */
+#word-list {
+    list-style: none; /* حيد النقط ديال القائمة */
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap; /* باش الكلمات يجو صف تحت صف إذا كانو طوال */
+    justify-content: center;
+    gap: 10px; /* المسافة بين الكلمات */
+    margin-bottom: 20px;
+}
+
+/* 4. تنسيق عام لعناصر شبكة الحروف (The Grid) */
+#word-search-grid {
+    display: grid; /* مهم جداً: هاد الخاصية كتمكننا نصايبو شبكة مربعات */
+    /* باقي التنسيق ديال الشبكة غادي نزيدوه في JavaScript حيت كيتعلق بحجم الشبكة لي غاتختاريه */
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin: 20px 0;
+    touch-action: none; /* مهم جداً للتليفونات باش نتحكمو في الجر (Swipe) */
+}
